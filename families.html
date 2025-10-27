@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources & Inventory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">BDMS</div>
+      <ul class="menu">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="families.html" class="active">Famlilies</a></li>
+        <li><a href="resource.html">Resources</a></li>
+        <li><a href="distributions.html">Distributions</a></li>
+        <li><a href="centers.html">Evac Centers</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="users.html">Manage Users</a></li>
+      </ul>
+      <button class="logout">Logout</button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="header">
+        <h1>Family Management</h1>
+        <p>Manage evacuee families and their information</p>
+        <a href="add-item.html" class="add-btn">+ Add New Family</a>
+      </header>
+
+      <!-- Stats cards -->
+      <section class="stats">
+        <div class="card blue">
+          <h2>2</h2>
+          <p>Total Families</p>
+        </div>
+        <div class="card green">
+          <h2>0</h2>
+          <p>Total Individuals</p>
+        </div>
+        <div class="card orange">
+          <h2>0</h2>
+          <p>Children</p>
+        </div>
+        <div class="card teal">
+          <h2>1</h2>
+          <p>Vulnerable</p>
+        </div>
+        <div class="card red">
+            <h2>1</h2>
+            <p>Active</p>
+        </div>
+        <div class="card gray">
+            <h2>3</h2>
+            <p>Returned</p>
+        </div>
+      </section>
+
+      <!-- Search + Filters -->
+      <section class="filters">
+        <input type="text" placeholder="Search items...">
+        <select>
+          <option>All categories</option>
+        </select>
+        <select>
+          <option>All resource levels</option>
+        </select>
+      </section>
+
+      <!-- Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Family ID</th>
+            <th>Family Name</th>
+            <th>Head of Family</th>
+            <th>Members</th>
+            <th>Address</th>
+            <th>Evac Center</th>
+            <th>Date Registered</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>FAM-0001</td>
+            <td>Evergarden</td>
+            <td>Violet Evergarden</td>
+            <td><span class="badge">2 Members</span></td>
+            <td>San Fernando</td>
+            <td>Barangay Hall</td>
+            <td>2025-10-11</td>
+            <td>Active</td>
+              <button class="view"></button>
+              <button class="edit"></button>
+              <button class="delete"></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+  </div>
+</body>
+</html>

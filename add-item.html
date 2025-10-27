@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Item - Inventory Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">BDMS</div>
+      <ul class="menu">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="families.html">Families</a></li>
+        <li class="active"><a href="resource.html">Resources</a></li>
+        <li><a href="distributions.html">Distributions</a></li>
+        <li><a href="centers.html">Evac Centers</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="users.html">Manage Users</a></li>
+      </ul>
+      <button class="logout">Logout</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="header">
+        <h1>+ Inventory Management</h1>
+        <p><a href="resources.html" class="breadcrumb">Resources</a> / Add New</p>
+      </header>
+
+      <!-- Inventory Form -->
+      <section class="form-section">
+        <div class="form-header">Inventory Information</div>
+
+        <form class="inventory-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Item Name*</label>
+              <input type="text" placeholder="e.g. Canned Sardines">
+            </div>
+            <div class="form-group">
+              <label>Category*</label>
+              <select>
+                <option>Select Item Category</option>
+                <option>Food</option>
+                <option>Water</option>
+                <option>Clothing</option>
+                <option>Medical Supplies</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Unit*</label>
+              <input type="text" placeholder="e.g. Bottle">
+            </div>
+            <div class="form-group">
+              <label>Resource Available*</label>
+              <input type="number" placeholder="Input num. available">
+            </div>
+            <div class="form-group">
+              <label>Number Distributed</label>
+              <input type="number" placeholder="Input num. distributed">
+            </div>
+            <div class="form-group">
+              <label>Status*</label>
+              <select>
+                <option>Choose availability</option>
+                <option>Available</option>
+                <option>Unavailable</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="note">
+            Inventory information will automatically be linked and viewable in the Resources & Inventory page when added.
+          </div>
+
+          <div class="buttons">
+            <button type="submit" class="save"> Save Item</button>
+            <a href="resource.html" class="cancel"> Cancel</a>
+          </div>
+        </form>
+
+        <!-- Instructions -->
+        <div class="instructions">
+          <h3>Instructions</h3>
+          <ul>
+            <li>All fields marked with * are required</li>
+            <li>Use clear and specific item names (e.g., 5kg Rice Sack instead of just Rice)</li>
+            <li>Maintain consistent units (e.g., Bottle, Sack, Piece)</li>
+            <li>Double-check quantities before saving to avoid duplication or incorrect reporting.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
